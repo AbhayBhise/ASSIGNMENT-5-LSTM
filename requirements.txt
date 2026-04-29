@@ -1,0 +1,10 @@
+tensorflow>=2.10
+numpy
+pandas
+fastapi
+uvicorn[standard]
+pydantic
+matplotlib
+pickle5
+streamlit
+requests
